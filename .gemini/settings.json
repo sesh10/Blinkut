@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blinkut-ops": {
+      "command": "/home/sesh10/Documents/acciojob/checking/blinkut/opsmcp",
+      "cwd": "/home/sesh10/Documents/acciojob/checking/blinkut",
+      "env": {
+        "LOG_DIR": "/home/sesh10/Documents/acciojob/checking/blinkut/logs",
+        "PROM_URL": "http://localhost:9090"
+      }
+    }
+  }
+}

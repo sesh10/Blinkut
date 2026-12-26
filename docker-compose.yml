@@ -23,7 +23,6 @@ x-app: &app
     SHED_WAIT_MS: ${SHED_WAIT_MS:-750}
     GATE_WAIT_MS: ${GATE_WAIT_MS:-1000}
     PAYMENT_TIMEOUT_S: ${PAYMENT_TIMEOUT_S:-30}
-    PAYMENT_TIMEOUT_S: ${PAYMENT_TIMEOUT_S:-30}
 
 services:
   postgres:
